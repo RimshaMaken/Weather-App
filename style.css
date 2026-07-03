@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background-color: #d4e3f0;;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h2{
+    margin-bottom: 25px;
+}
+header{
+    background-color: white;
+    border-radius: 12px;
+    width: 320px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+
+}
+input{
+    width: 100%;
+    border-radius: 8px;
+    padding: 8px 12px;
+    font-size: 15px;
+    border: 1px solid #ddd;
+    margin-bottom: 12px;
+    outline: none;
+}
+input:focus{
+    border-color:  #4a90d9 ;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #4a90d9;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    transition: background-color 0.2s;
+}
+button:hover{
+    background-color: #3a78b5;
+}
+
+.weather-result{
+    margin-top: 20px;
+}
+#cityName {
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #212121;
+}
+
+#temprature {
+    font-size: 36px;
+    font-weight: bold;
+    color: #4a90d9;
+}
+
+#condition {
+    font-size: 15px;
+    color: #777;
+    margin-top: 4px;
+}
+
+#weatherIcon {
+    margin: 8px 0;
+}
+
+#feelsLike, #humidity {
+    font-size: 14px;
+    color: #555;
+    margin-top: 2px;
+}
